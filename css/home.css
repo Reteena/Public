@@ -248,11 +248,11 @@
 }
 
 .lark-visual {
-  background: #101716;
+  background: #e5e8e3;
 }
 
 .lark-visual img {
-  filter: sepia(0.18) hue-rotate(80deg) saturate(0.7);
+  object-position: 50% 50%;
 }
 
 .nrdo-visual {
@@ -261,7 +261,7 @@
 }
 
 .nrdo-visual img {
-  object-position: 58% 50%;
+  object-position: 50% 50%;
 }
 
 .project-status {
