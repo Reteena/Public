@@ -3,184 +3,145 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reteena is a research community building applied AI across neural data, biological systems, and collective decision-making. Explore our research." />
+  <meta name="theme-color" content="#f0f1eb" />
   <title>Reteena</title>
-  <link rel="icon" type="image/png" href="image/favicon.png">
-  <link rel="shortcut icon" type="image/png" href="image/favicon.png">
-  <link rel="apple-touch-icon" href="image/favicon.png">
+  <link rel="icon" type="image/png" sizes="256x256" href="image/favicon.png?v=2">
+  <link rel="shortcut icon" type="image/png" href="image/favicon.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
-  <div class="frame">
-    <header id="header" class="header">
-      <div class="header-container">
-        <div class="glass-container">
-          <div class="glass-effect-backdrop"></div>
-          <div class="glass-effect top"></div>
-          <div class="glass-effect bottom"></div>
-          <div class="glass-effect left"></div>
-          <div class="glass-effect right"></div>
-        </div>
-        <div class="header-content">
-          <a href="/" class="logo" style="text-decoration: none; color: #000;">Reteena</a>
-        </div>
-      </div>
+<body class="home-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="site-shell">
+    <header id="site-header" class="site-header">
+      <a href="/" class="brand" aria-label="Reteena home">Reteena</a>
+
     </header>
 
-    <main>
-      <!-- Hero Section - Visible on Load -->
-      <section class="hero-section" aria-labelledby="hero-title">
-        <div class="hero-visual" aria-hidden="true"></div>
+    <main id="main-content">
+      <section class="hero-card" aria-labelledby="hero-title">
+        <img class="hero-background" src="image/hero-landscape.jpg" alt="" width="2000" height="1500" fetchpriority="high">
         <div class="hero-content">
-          <h1 id="hero-title" class="hero-brand">Reteena</h1>
-          <p class="hero-tagline">For a better brain &amp; mind.</p>
-          <a class="hero-cta" href="#trident">Explore our research</a>
+          <h1 id="hero-title">Applied AI Group for<br><span class="hero-accent">Neurodegenerative Diseases.</span></h1>
         </div>
       </section>
 
-      <!-- Content Section - Visible on Scroll -->
-      <section class="content-section">
-        <section class="intro scroll-fade">
-          <p class="subtitle">Reteena is a research community that builds applied AI for the brain in mind.</p>
-        </section>
+      <section class="research-section" id="research" aria-label="Research projects">
 
-        <div class="project-card">
-          <hr class="divider" />
-          <section class="project scroll-fade" id="trident">
-            <img src="image/image4.png" alt="TRIDENT project illustration">
-
-            <span class="project-index">01</span>
-            <div class="project-meta">
-              <span class="project-title">TRIDENT</span>
-              <span class="project-collaboration">In Progress</span>
+        <div class="project-grid">
+          <article class="project-card project-zarrfm reveal" id="zarrfm" aria-labelledby="zarrfm-title">
+            <a class="project-card-link" href="https://github.com/reteena/ZarrFM" target="_blank" rel="noopener noreferrer" aria-label="View ZarrFM on GitHub (opens in a new tab)"></a>
+            <div class="project-visual zarrfm-visual">
+              <img src="image/image4.png" alt="" loading="lazy" width="5616" height="1420">
+              <span class="project-status project-status-light">GitHub <span aria-hidden="true">↗</span></span>
             </div>
-
-            <p class="project-description">
-              TRIDENT is personalized neural decoding for motor intent—mapping an individual’s neural activity to movement-related signals with models tuned to that person. The goal is reliable, efficient readout for motor interfaces and clinical workflows, not one-size-fits-all decoding.
-            </p>
-
-            <div class="project-footer">
-              <span class="project-link"><i class="fa-solid fa-link"></i>Neural Decoding</span>
-              <span class="project-tags"><i class="fa-solid fa-tags"></i> Neural Decoding, Motor, Personalized AI</span>
-            </div>
-          </section>
-        </div>
-
-        <div class="project-card">
-          <hr class="divider" />
-          <section class="project scroll-fade" id="lark">
-            <img src="image/image3.png" alt="Lark Multi-Stakeholder LLM Agents project illustration">
-
-            <span class="project-index">02</span>
-            <div class="project-meta">
-              <span class="project-title">Lark Multi-Stakeholder LLM Agents</span>
-              <span class="project-collaboration">NeurIPS Workshop 2025 Publication</span>
-            </div>
-
-            <p class="project-description">
-              Lark is a biologically inspired decision-making framework that pairs LLM reasoning with an evolutionary, stakeholder-aware multi-agent system. Plasticity, duplication and maturation, ranked-choice aggregation, and compute-aware optimization produce concise strategies that balance competing priorities without collapsing into a single viewpoint.
-            </p>
-
-            <div class="project-footer">
-              <span class="project-link"><i class="fa-solid fa-link"></i>NeurIPS Workshop 2025</span>
-              <span class="project-tags"><i class="fa-solid fa-tags"></i> Multi-Agent Systems, LLM, Decision Making</span>
-            </div>
-          </section>
-        </div>
-
-        <div class="project-card">
-          <hr class="divider" />
-          <section class="project scroll-fade" id="nrdo">
-            <img src="image/image2.png" alt="NRDO project illustration">
-
-            <span class="project-index">03</span>
-            <div class="project-meta">
-              <span class="project-title">NRDO</span>
-              <span class="project-collaboration">OpenReview Preprint</span>
-            </div>
-
-            <p class="project-description">
-              Graph-based spatial-transcriptomics models often universally tie predictions over measured spots, which leaves expression undefined between any two nodes. Neural Reaction–Diffusion Operators (NRDO) encode irregular samples into a continuous latent field, evolve it under a learned anisotropic reaction–diffusion equation, and decode expression at arbitrary coordinates. Via Strang splitting, the solver integrates diffusion exactly in the Fourier domain to provide stable, second-order schemes. Across 22 sections from four technologies, NRDO improves masked-region reconstruction over graph, Gaussian-process, neural-field, and imputation baselines. These improvements also survive Holm correction against 4 of 7 baselines, one of which also includes a graph model. Parameter-matched controls attribute the gains to operator structure rather than increased model capacity, and improvements increase with gene-level spatial autocorrelation and vanish for genes that lack spatial structure. We prove that a single stationary snapshot constrains the reaction network to only a Lebesgue-null subset of latent space, which bounds any method of this class that could identify from static tissue. Two limitations remain: comparison against the strongest graph baseline is limited by available specimens, and predicted fields are smoother than the measurements.
-            </p>
-
-            <div class="project-footer">
-              <a class="project-link" href="https://openreview.net/forum?id=05dkGJ3rVO" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-link"></i>OpenReview</a>
-              <span class="project-tags"><i class="fa-solid fa-tags"></i> Spatial Transcriptomics, Neural Operators, PDEs</span>
-            </div>
-          </section>
-        </div>
-
-        <footer class="footer-section scroll-fade">
-          <div class="footer-divider"></div>
-          <div class="footer-container">
-            <div class="footer-brand">
-              <h2 class="footer-logo">Reteena</h2>
-            </div>
-
-            <div class="footer-columns">
-              <div class="footer-column">
-                <h3 class="footer-column-header">Company</h3>
-                <a href="/" class="footer-link">Home</a>
-                <a href="mailto:hello@reteena.org" class="footer-link">Contact</a>
+            <div class="project-body">
+              <div class="project-heading">
+                <img class="project-logo" src="image/zarrfm-logo.png" alt="" loading="lazy" width="1080" height="1080">
+                <h3 id="zarrfm-title">ZarrFM</h3>
               </div>
-
-              <div class="footer-column">
-                <h3 class="footer-column-header">Socials</h3>
-                <a href="https://linkedin.com/company/reteena" target="_blank" class="footer-link">LinkedIn</a>
-                <a href="https://github.com/reteena" target="_blank" class="footer-link">GitHub</a>
+              <p class="project-description">An execution-oriented storage layer for EEG foundation-model pretraining that complements BIDS by storing a corpus as a single Zarr v3 hierarchy with indexed metadata, canonical channel spaces, explicit masks, hash-stable subject splits, verified event tables, and block-aligned shading.</p>
+              <div class="project-actions">
+                <ul class="tag-list" aria-label="Research topics">
+                  <li>EEG foundation models</li>
+                  <li>Zarr v3</li>
+                </ul>
+                <span class="paper-link" aria-hidden="true">
+                  View project <span>↗</span>
+                </span>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="footer-bottom">
-            <p class="footer-copyright">© 2026 Copyright. All Rights Reserved.</p>
-          </div>
-        </footer>
+          <article class="project-card project-lark reveal" id="lark" aria-labelledby="lark-title">
+            <a class="project-card-link" href="/post?id=lark" aria-label="Read the Lark research article"></a>
+            <div class="project-visual lark-visual" aria-hidden="true">
+              <img src="image/hero-lark.webp" alt="" loading="lazy" width="1200" height="710">
+              <span class="project-status project-status-light">NeurIPS Workshop 2025</span>
+            </div>
+            <div class="project-body">
+              <h3 id="lark-title">Lark</h3>
+              <p class="project-description">A biologically inspired framework pairing LLM reasoning with an evolutionary, stakeholder-aware multi-agent system for balanced decision-making.</p>
+              <div class="project-actions">
+                <ul class="tag-list" aria-label="Research topics">
+                  <li>LLM agents</li>
+                  <li>Decision making</li>
+                </ul>
+                <span class="paper-link" aria-hidden="true">Read research <span>↗</span></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-nrdo reveal" id="nrdo" aria-labelledby="nrdo-title">
+            <a class="project-card-link" href="https://openreview.net/forum?id=05dkGJ3rVO" target="_blank" rel="noopener noreferrer" aria-label="Read NRDO on OpenReview (opens in a new tab)"></a>
+            <div class="project-visual nrdo-visual" aria-hidden="true">
+              <img src="image/image2.png" alt="" loading="lazy" width="5616" height="1420">
+              <span class="project-status project-status-light">OpenReview preprint</span>
+            </div>
+            <div class="project-body">
+              <h3 id="nrdo-title">NRDO</h3>
+              <p class="project-description">Neural Reaction–Diffusion Operators model gene expression as a continuous field, decoding expression at arbitrary coordinates through learned anisotropic reaction–diffusion dynamics.</p>
+
+              <details class="research-abstract">
+                <summary>Read research abstract <span aria-hidden="true"></span></summary>
+                <div class="abstract-content">
+                  <p>Graph-based spatial-transcriptomics models often universally tie predictions over measured spots, which leaves expression undefined between any two nodes. Neural Reaction–Diffusion Operators (NRDO) encode irregular samples into a continuous latent field, evolve it under a learned anisotropic reaction–diffusion equation, and decode expression at arbitrary coordinates. Via Strang splitting, the solver integrates diffusion exactly in the Fourier domain to provide stable, second-order schemes.</p>
+                  <p>Across 22 sections from four technologies, NRDO improves masked-region reconstruction over graph, Gaussian-process, neural-field, and imputation baselines. These improvements also survive Holm correction against 4 of 7 baselines, one of which also includes a graph model. Parameter-matched controls attribute the gains to operator structure rather than increased model capacity, and improvements increase with gene-level spatial autocorrelation and vanish for genes that lack spatial structure.</p>
+                  <p>We prove that a single stationary snapshot constrains the reaction network to only a Lebesgue-null subset of latent space, which bounds any method of this class that could identify from static tissue. Two limitations remain: comparison against the strongest graph baseline is limited by available specimens, and predicted fields are smoother than the measurements.</p>
+                </div>
+              </details>
+
+              <div class="project-actions">
+                <ul class="tag-list" aria-label="Research topics">
+                  <li>Neural operators</li>
+                  <li>PDEs</li>
+                </ul>
+                <span class="paper-link" aria-hidden="true">
+                  OpenReview <span>↗</span>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
       </section>
+
     </main>
+
+    <footer class="site-footer" id="contact" aria-label="Contact and social links">
+      <p>© 2026 Reteena</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="mailto:hello@reteena.org">Contact <span aria-hidden="true">↗</span></a>
+        <a href="https://linkedin.com/company/reteena" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/reteena" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </footer>
   </div>
 
-  <svg style="display:none;">
-    <filter id="distortion">
-      <feTurbulence type="turbulence" baseFrequency="0.01 0.1" numOctaves="1" result="turbulence"/>
-      <feDisplacementMap in2="turbulence" in="SourceGraphic" scale="8" xChannelSelector="R" yChannelSelector="G"/>
-    </filter>
-  </svg>
-
   <script>
-    // Add scroll effect for header
-    window.addEventListener('scroll', function() {
-      const header = document.getElementById('header');
-      if (window.scrollY > 50) {
-        header.classList.add('scrolled');
-      } else {
-        header.classList.remove('scrolled');
-      }
-    });
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-    // Scroll animation observer
-    const observerOptions = {
-      threshold: 0.1,
-      rootMargin: '0px 0px -50px 0px'
-    };
+    const revealElements = document.querySelectorAll('.reveal');
+    if (reduceMotion.matches || !('IntersectionObserver' in window)) {
+      revealElements.forEach(element => element.classList.add('visible'));
+    } else {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px' });
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, observerOptions);
-
-    // Observe all elements with scroll-fade class
-    document.addEventListener('DOMContentLoaded', () => {
-      const scrollElements = document.querySelectorAll('.scroll-fade');
-      scrollElements.forEach(el => observer.observe(el));
-    });
+      revealElements.forEach(element => revealObserver.observe(element));
+    }
   </script>
 </body>
 </html>
